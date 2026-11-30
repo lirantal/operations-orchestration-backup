@@ -83,3 +83,14 @@ Upgrade the pin and matching lockfile metadata together in a maintenance PR.
 Choose a release at least 30 days old and run the project checks with it.
 Keep `.npmrc` and `pnpm-workspace.yaml` security policies enabled.
 Periodic upgrade automation is not configured.
+
+## Changesets version baseline
+
+The package version is aligned with the last published npm release (2.0.1).
+Keep that baseline before applying a Changeset; `0.0.0-development` is a
+semantic-release placeholder and must not be published by Changesets.
+The release workflow rejects that placeholder before running the action.
+
+Changesets configuration is committed in `.changeset/config.json`. Add a
+changeset for published behavior changes; the release workflow on `master`
+creates the version PR and publishes after it is merged.

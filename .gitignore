@@ -3,3 +3,6 @@ node_modules/
 *.txt
 *.json
 *.out
+
+# Changesets release configuration must be committed.
+!/.changeset/config.json
