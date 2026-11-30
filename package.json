@@ -1,6 +1,6 @@
 {
   "name": "operations-orchestration-backup",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "NodeJS Backup Tool (Import/Export) for HPE's Operations Orchestration",
   "main": "index.js",
   "scripts": {
