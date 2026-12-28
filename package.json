@@ -54,7 +54,7 @@
     "mocha-lcov-reporter": "^1.0.0",
     "should": "^13.2.3",
     "concat-stream": "^2.0.0",
-    "@changesets/changelog-github": "^1.0.0",
+    "@changesets/changelog-github": "^2.0.0",
     "@changesets/cli": "^3.0.0",
     "markdownlint-cli": "0.50.0"
   },
