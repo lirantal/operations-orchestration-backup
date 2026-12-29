@@ -26,7 +26,7 @@ describe('Operations Orchestration Backup CLI - Test Suite', function() {
     });
 
     it('CLI with no arguments should show the usage information', function (done) {
-        var proc = child.spawn(this.executable);
+        var proc = child.spawn(process.execPath, [this.executable]);
         var output = '';
 
         proc.stdout.pipe(concat(function (stdout) {
